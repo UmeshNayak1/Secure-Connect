@@ -67,16 +67,49 @@ const Index = () => {
             Get Started
           </Button>
         </div>
-        <footer className="mt-20 border-t border-border/40 py-6">
-          <div className="container mx-auto px-4 text-center space-y-2">
-            <p className="text-sm text-muted-foreground">
-              © {new Date().getFullYear()} SecureConnect. All rights reserved.
-            </p>
-            <p className="text-xs text-muted-foreground">
-              • Free to use • No ads • Privacy-first
-            </p>
+        <footer className="mt-24 mx-6 mb-6 bg-gradient-primary text-white rounded-[20%] shadow-xl shadow-black/20 overflow-hidden">
+
+        {/* subtle top highlight */}
+        <div className="h-px bg-white/20 w-full"></div>
+
+        <div className="container mx-auto px-8 py-12">
+
+          {/* Top section */}
+          <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+
+            {/* Brand */}
+            <div className="text-center md:text-left">
+              <h2 className="text-xl font-semibold tracking-tight">
+                SecureConnect
+              </h2>
+              <p className="text-white/80 text-sm mt-2">
+                Secure. Private. Modern communication platform.
+              </p>
+            </div>
+
+            {/* Links */}
+            <div className="flex items-center gap-8 text-sm text-white/80">
+              <span className="hover:text-white hover:translate-y-[-1px] transition-all duration-200 cursor-pointer">
+                Privacy
+              </span>
+              <span className="hover:text-white hover:translate-y-[-1px] transition-all duration-200 cursor-pointer">
+                Terms
+              </span>
+              <span className="hover:text-white hover:translate-y-[-1px] transition-all duration-200 cursor-pointer">
+                Contact
+              </span>
+            </div>
+
           </div>
-        </footer>
+
+          {/* Bottom */}
+          <div className="text-center text-xs text-white/60 mt-10">
+            © {new Date().getFullYear()} SecureConnect. All rights reserved.
+          </div>
+
+        </div>
+
+      </footer>
       </div>
     </div>
   );
